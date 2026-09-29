@@ -1,0 +1,575 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="toolstripTextCut.Text" xml:space="preserve">
+    <value>Вырезать</value>
+  </data>
+  <data name="toolstripTextCopy.Text" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="toolstripTextPaste.Text" xml:space="preserve">
+    <value>Вставить</value>
+  </data>
+  <data name="toolstripEditUndo.Text" xml:space="preserve">
+    <value>Отменить</value>
+  </data>
+  <data name="toolstripEditRedo.Text" xml:space="preserve">
+    <value>Вернуть</value>
+  </data>
+  <data name="toolstripFormatBold.Text" xml:space="preserve">
+    <value>Жирный</value>
+  </data>
+  <data name="toolstripFormatUnderline.Text" xml:space="preserve">
+    <value>Подчеркивание</value>
+  </data>
+  <data name="toolstripFormatItalic.Text" xml:space="preserve">
+    <value>Курсив</value>
+  </data>
+  <data name="toolstripFontDialog.Text" xml:space="preserve">
+    <value>Шрифт</value>
+  </data>
+  <data name="toolstripFontNormal.Text" xml:space="preserve">
+    <value>Нормальный стиль</value>
+  </data>
+  <data name="toolstripColorDialog.Text" xml:space="preserve">
+    <value>Цвет шрифта</value>
+  </data>
+  <data name="toolstripFontIncrease.Text" xml:space="preserve">
+    <value>Увеличить </value>
+  </data>
+  <data name="toolstripFontDecrease.Text" xml:space="preserve">
+    <value>Уменьшить шрифт</value>
+  </data>
+  <data name="toolstripJustifyLeft.Text" xml:space="preserve">
+    <value>Выровнять влево</value>
+  </data>
+  <data name="toolstripJustifyCenter.Text" xml:space="preserve">
+    <value>По центру</value>
+  </data>
+  <data name="toolstripJustifyRight.Text" xml:space="preserve">
+    <value>Выровнять вправо</value>
+  </data>
+  <data name="toolstripFontIndent.Text" xml:space="preserve">
+    <value>Увеличить отступ</value>
+  </data>
+  <data name="toolstripFontOutdent.Text" xml:space="preserve">
+    <value>Уменьшить отступ</value>
+  </data>
+  <data name="toolstripListOrdered.Text" xml:space="preserve">
+    <value>Нумерованный список</value>
+  </data>
+  <data name="toolstripListUnordered.Text" xml:space="preserve">
+    <value>Маркированный список</value>
+  </data>
+  <data name="toolstripInsertLine.Text" xml:space="preserve">
+    <value>Вставить линию</value>
+  </data>
+  <data name="toolstripInsertTable.Text" xml:space="preserve">
+    <value>Вставить таблицу</value>
+  </data>
+  <data name="toolstripInsertImage.Text" xml:space="preserve">
+    <value>Вставить изображение</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="toolstripInsertImage.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="toolstripInsertLink.Text" xml:space="preserve">
+    <value>Вставить ссылку</value>
+  </data>
+  <data name="toolstripFindReplace.Text" xml:space="preserve">
+    <value>Поиск и замена</value>
+  </data>
+  <data name="toolstripDocumentPrint.Text" xml:space="preserve">
+    <value>Печать</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="toolstripEditor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>591, 25</value>
+  </data>
+  <data name="contextTableModify.Size" type="System.Drawing.Size, System.Drawing">
+    <value>166, 22</value>
+  </data>
+  <data name="contextTableModify.Text" xml:space="preserve">
+    <value>Свойства</value>
+  </data>
+  <data name="contextTableInsertRow.Size" type="System.Drawing.Size, System.Drawing">
+    <value>166, 22</value>
+  </data>
+  <data name="contextTableInsertRow.Text" xml:space="preserve">
+    <value>Добавить строку</value>
+  </data>
+  <data name="contextTableDeleteRow.Size" type="System.Drawing.Size, System.Drawing">
+    <value>166, 22</value>
+  </data>
+  <data name="contextTableDeleteRow.Text" xml:space="preserve">
+    <value>Удалить строку</value>
+  </data>
+  <data name="contextTable.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 22</value>
+  </data>
+  <data name="contextTable.Text" xml:space="preserve">
+    <value>Таблица</value>
+  </data>
+  <data name="contextEditUndo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>212, 22</value>
+  </data>
+  <data name="contextEditUndo.Text" xml:space="preserve">
+    <value>Отменить</value>
+  </data>
+  <data name="contextEditRedo.Size" type="System.Drawing.Size, System.Drawing">
+    <value>212, 22</value>
+  </data>
+  <data name="contextEditRedo.Text" xml:space="preserve">
+    <value>Вернуть</value>
+  </data>
+  <data name="toolStripSeparator14.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 6</value>
+  </data>
+  <data name="contextEditCut.Size" type="System.Drawing.Size, System.Drawing">
+    <value>212, 22</value>
+  </data>
+  <data name="contextEditCut.Text" xml:space="preserve">
+    <value>Вырезать</value>
+  </data>
+  <data name="contextEditCopy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>212, 22</value>
+  </data>
+  <data name="contextEditCopy.Text" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="contextEditPaste.Size" type="System.Drawing.Size, System.Drawing">
+    <value>212, 22</value>
+  </data>
+  <data name="contextEditPaste.Text" xml:space="preserve">
+    <value>Вставить</value>
+  </data>
+  <data name="toolStripSeparator15.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 6</value>
+  </data>
+  <data name="contextEditFindReplace.Size" type="System.Drawing.Size, System.Drawing">
+    <value>212, 22</value>
+  </data>
+  <data name="contextEditFindReplace.Text" xml:space="preserve">
+    <value>Найти и заменить</value>
+  </data>
+  <data name="toolStripSeparator16.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 6</value>
+  </data>
+  <data name="contextEditUnselect.Size" type="System.Drawing.Size, System.Drawing">
+    <value>212, 22</value>
+  </data>
+  <data name="contextEditUnselect.Text" xml:space="preserve">
+    <value>Снять выделение</value>
+  </data>
+  <data name="contextEditSelectAll.Size" type="System.Drawing.Size, System.Drawing">
+    <value>212, 22</value>
+  </data>
+  <data name="contextEditSelectAll.Text" xml:space="preserve">
+    <value>Выделить все</value>
+  </data>
+  <data name="contextEditDelete.Size" type="System.Drawing.Size, System.Drawing">
+    <value>212, 22</value>
+  </data>
+  <data name="contextEditDelete.Text" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="contextEdit.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 22</value>
+  </data>
+  <data name="contextEdit.Text" xml:space="preserve">
+    <value>Правка</value>
+  </data>
+  <data name="contextDocumentOpen.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextDocumentOpen.Text" xml:space="preserve">
+    <value>Открыть</value>
+  </data>
+  <data name="toolStripSeparator9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 6</value>
+  </data>
+  <data name="contextDocumentPrint.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextDocumentPrint.Text" xml:space="preserve">
+    <value>Печать</value>
+  </data>
+  <data name="toolStripSeparator10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 6</value>
+  </data>
+  <data name="contextDocumentToolbar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextDocumentToolbar.Text" xml:space="preserve">
+    <value>Панель</value>
+  </data>
+  <data name="contextDocumentScrollbar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextDocumentScrollbar.Text" xml:space="preserve">
+    <value>Прокрутка</value>
+  </data>
+  <data name="contextDocumentWordwrap.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextDocumentWordwrap.Text" xml:space="preserve">
+    <value>Перенос</value>
+  </data>
+  <data name="contextDocumentOverwrite.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextDocumentOverwrite.Text" xml:space="preserve">
+    <value>Перезаписать</value>
+  </data>
+  <data name="contextDocument.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 22</value>
+  </data>
+  <data name="contextDocument.Text" xml:space="preserve">
+    <value>Документ</value>
+  </data>
+  <data name="toolStripSeparator7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>127, 6</value>
+  </data>
+  <data name="contextFormatFontDialog.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatFontDialog.Text" xml:space="preserve">
+    <value>Шрифт</value>
+  </data>
+  <data name="contextFormatColorDialog.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatColorDialog.Text" xml:space="preserve">
+    <value>Цвет шрифта</value>
+  </data>
+  <data name="toolStripSeparator11.Size" type="System.Drawing.Size, System.Drawing">
+    <value>206, 6</value>
+  </data>
+  <data name="contextFormatNormal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatNormal.Text" xml:space="preserve">
+    <value>Нормальный</value>
+  </data>
+  <data name="contextFormatBold.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatBold.Text" xml:space="preserve">
+    <value>Жирный</value>
+  </data>
+  <data name="contextFormatItalic.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatItalic.Text" xml:space="preserve">
+    <value>Курсив</value>
+  </data>
+  <data name="contextFormatUnderline.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatUnderline.Text" xml:space="preserve">
+    <value>Подчеркнутый</value>
+  </data>
+  <data name="contextFormatSuperscript.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatSuperscript.Text" xml:space="preserve">
+    <value>Надстрочный</value>
+  </data>
+  <data name="contextFormatSubscript.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatSubscript.Text" xml:space="preserve">
+    <value>Подстрочный</value>
+  </data>
+  <data name="contextFormatStrikeout.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatStrikeout.Text" xml:space="preserve">
+    <value>Зачёркнутый</value>
+  </data>
+  <data name="toolStripSeparator12.Size" type="System.Drawing.Size, System.Drawing">
+    <value>206, 6</value>
+  </data>
+  <data name="contextFormatIncrease.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatIncrease.Text" xml:space="preserve">
+    <value>Увеличить кегль</value>
+  </data>
+  <data name="contextFormatDecrease.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatDecrease.Text" xml:space="preserve">
+    <value>Уменьшить кегль</value>
+  </data>
+  <data name="contextFormatIndent.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatIndent.Text" xml:space="preserve">
+    <value>Увеличить отступ</value>
+  </data>
+  <data name="contextFormatOutdent.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatOutdent.Text" xml:space="preserve">
+    <value>Уменьшить отступ</value>
+  </data>
+  <data name="toolStripSeparator13.Size" type="System.Drawing.Size, System.Drawing">
+    <value>206, 6</value>
+  </data>
+  <data name="contextFormatListOrdered.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatListOrdered.Text" xml:space="preserve">
+    <value>Нумерованный список</value>
+  </data>
+  <data name="contextFormatListUnordered.Size" type="System.Drawing.Size, System.Drawing">
+    <value>209, 22</value>
+  </data>
+  <data name="contextFormatListUnordered.Text" xml:space="preserve">
+    <value>Маркированный список</value>
+  </data>
+  <data name="contextFormat.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 22</value>
+  </data>
+  <data name="contextFormat.Text" xml:space="preserve">
+    <value>Формат</value>
+  </data>
+  <data name="contextJustifyLeft.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 22</value>
+  </data>
+  <data name="contextJustifyLeft.Text" xml:space="preserve">
+    <value>Влево</value>
+  </data>
+  <data name="contextJustifyCenter.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 22</value>
+  </data>
+  <data name="contextJustifyCenter.Text" xml:space="preserve">
+    <value>По центру</value>
+  </data>
+  <data name="contextJustifyRight.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 22</value>
+  </data>
+  <data name="contextJustifyRight.Text" xml:space="preserve">
+    <value>Вправо</value>
+  </data>
+  <data name="contextJustify.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 22</value>
+  </data>
+  <data name="contextJustify.Text" xml:space="preserve">
+    <value>Выравнивание</value>
+  </data>
+  <data name="contextFormattingNormal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>211, 22</value>
+  </data>
+  <data name="contextFormattingNormal.Text" xml:space="preserve">
+    <value>Нормальный</value>
+  </data>
+  <data name="contextFormattingHeading1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>211, 22</value>
+  </data>
+  <data name="contextFormattingHeading1.Text" xml:space="preserve">
+    <value>Заголовок 1</value>
+  </data>
+  <data name="contextFormattingHeading2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>211, 22</value>
+  </data>
+  <data name="contextFormattingHeading2.Text" xml:space="preserve">
+    <value>Заголовок 2</value>
+  </data>
+  <data name="contextFormattingHeading3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>211, 22</value>
+  </data>
+  <data name="contextFormattingHeading3.Text" xml:space="preserve">
+    <value>Заголовок 3</value>
+  </data>
+  <data name="contextFormattingHeading4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>211, 22</value>
+  </data>
+  <data name="contextFormattingHeading4.Text" xml:space="preserve">
+    <value>Заголовок 4</value>
+  </data>
+  <data name="contextFormattingHeading5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>211, 22</value>
+  </data>
+  <data name="contextFormattingHeading5.Text" xml:space="preserve">
+    <value>Заголовок 5</value>
+  </data>
+  <data name="contextFormattingFormatted.Size" type="System.Drawing.Size, System.Drawing">
+    <value>211, 22</value>
+  </data>
+  <data name="contextFormattingFormatted.Text" xml:space="preserve">
+    <value>Форматированный текст</value>
+  </data>
+  <data name="contextFormatting.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 22</value>
+  </data>
+  <data name="contextFormatting.Text" xml:space="preserve">
+    <value>Стиль</value>
+  </data>
+  <data name="toolStripSeparator8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>127, 6</value>
+  </data>
+  <data name="contextInsertLine.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextInsertLine.Text" xml:space="preserve">
+    <value>Линия</value>
+  </data>
+  <data name="contextInsertLink.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextInsertLink.Text" xml:space="preserve">
+    <value>Ссылка</value>
+  </data>
+  <data name="contextInsertImage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextInsertImage.Text" xml:space="preserve">
+    <value>Изображение</value>
+  </data>
+  <data name="contextInsertImage.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="contextInsertText.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextInsertText.Text" xml:space="preserve">
+    <value>Текст</value>
+  </data>
+  <data name="contextInsertHtml.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextInsertTable.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 22</value>
+  </data>
+  <data name="contextInsertTable.Text" xml:space="preserve">
+    <value>Таблицу</value>
+  </data>
+  <data name="contextInsert.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 22</value>
+  </data>
+  <data name="contextInsert.Text" xml:space="preserve">
+    <value>Вставка</value>
+  </data>
+  <data name="contextEditor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 170</value>
+  </data>
+</root>
